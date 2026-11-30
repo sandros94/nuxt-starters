@@ -19,8 +19,8 @@
     "test:browser": "playwright test"
   },
   "dependencies": {
-    "@iconify-json/lucide": "npm:@iconify-json/lucide@^1.2.158",
-    "@nuxt/ui": "npm:@nuxt/ui@^4.13.0",
+    "@iconify-json/lucide": "npm:@iconify-json/lucide@^1.2.161",
+    "@nuxt/ui": "npm:@nuxt/ui@^4.13.1",
     "nuxt": "npm:nuxt@^4.7.0",
     "tailwindcss": "npm:tailwindcss@^4.3.5",
     "vue": "npm:vue@^3.5.46"
@@ -33,9 +33,9 @@
     "@vue/test-utils": "npm:@vue/test-utils@^2.6.0",
     "golar": "npm:golar@^0.1.11",
     "happy-dom": "npm:happy-dom@^20.14.6",
-    "oxfmt": "npm:oxfmt@^0.79.0",
-    "oxlint": "npm:oxlint@^1.94.0",
-    "oxlint-tsgolint": "npm:oxlint-tsgolint@~7.0.2008",
+    "oxfmt": "npm:oxfmt@^0.80.0",
+    "oxlint": "npm:oxlint@^1.95.0",
+    "oxlint-tsgolint": "npm:oxlint-tsgolint@~7.0.2009",
     "playwright-core": "npm:playwright-core@^1.65.1",
     "simple-git-hooks": "npm:simple-git-hooks@^2.14.0",
     "typescript": "npm:typescript@^7.0.2",
